@@ -1,0 +1,1 @@
+the app stores your text in a file inside the app's private storage on your device; nothing is transmitted anywhere; no account, no analytics, no ads; contact email
